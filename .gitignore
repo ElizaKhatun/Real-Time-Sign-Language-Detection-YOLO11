@@ -1,0 +1,14 @@
+﻿.venv/
+runs/
+dataset/
+Bangladeshi Sign Language (Bdsl) Words dataset/
+external_test/
+__pycache__/
+*.pyc
+.vscode/
+models/best.pt
+models/last.pt
+
+*dataset*/
+
+outputs/evaluation/

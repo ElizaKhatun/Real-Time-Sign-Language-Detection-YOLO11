@@ -1,0 +1,11 @@
+Image,Actual,Predicted,Confidence,Correct
+color.jpeg,Color,They,82.16,False
+Friend.jpeg,Friend,Request,93.81,False
+Myself.jpeg,Myself,Myself,66.42,True
+Promise.jpeg,Promise,Promise,99.33,True
+Request.jpeg,Request,Request,66.49,True
+Salam.jpeg,Salam,Salam,83.66,True
+surprise.jpeg,Surprise,Surprise,99.57,True
+They.jpeg,They,They,96.42,True
+Think.jpeg,Think,Salam,57.64,False
+You.jpeg,You,You,97.0,True

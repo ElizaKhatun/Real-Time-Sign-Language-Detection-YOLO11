@@ -1,0 +1,17 @@
+
+path: dataset/split
+train: train
+val: val
+test: test
+
+names:
+  0: Color
+  1: Friend
+  2: Myself
+  3: Promise
+  4: Request
+  5: Salam
+  6: Surprise
+  7: They
+  8: Think
+  9: You
